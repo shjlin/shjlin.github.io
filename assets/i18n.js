@@ -114,7 +114,7 @@ window.I18N = {
 
   "zh-HK": {
     "meta.title": "Shing Ho J. Lin · 幾何學習與視覺",
-    "meta.desc": "清華大學 IVG 工學 PG，研究表徵學習、幾何深度學習與空間智能。",
+    "meta.desc": "清華大學 IVG 工學碩士研究生，研究表徵學習、幾何深度學習與空間智能。",
 
     "nav.about": "關於",
     "nav.news": "動態",
@@ -123,9 +123,9 @@ window.I18N = {
     "nav.honors": "榮譽",
     "nav.service": "服務",
 
-    "hero.kicker": "工學 PG · 控制科學與工程 · 清華 IVG",
+    "hero.kicker": "工學碩士研究生 · 控制科學與工程 · 清華 IVG",
     "hero.line": "我研究<em>幾何</em>如何塑造表徵學習：由雙曲空間、矩陣流形，到四維視覺與空間智能。",
-    "hero.bio": "我是清華大學自動化系<a href=\"https://ivg.au.tsinghua.edu.cn/\" target=\"_blank\" rel=\"noopener\">智能視覺組</a>（IVG）的<strong>工學 PG</strong>，修讀<strong>控制科學與工程 · 模式識別與智能系統方向</strong>（研究型，類近其他體系下的 MPhil），由<a href=\"https://www.au.tsinghua.edu.cn/info/1084/1699.htm\" target=\"_blank\" rel=\"noopener\">周傑教授</a>與<a href=\"https://www.au.tsinghua.edu.cn/info/1096/2329.htm\" target=\"_blank\" rel=\"noopener\">魯繼文教授</a>聯合指導。此前於 2025 年在中國科學院大學<a href=\"https://www.ucas.ac.cn\" target=\"_blank\" rel=\"noopener\">人工智能學院</a>取得<strong>工學學士學位（人工智能）</strong>，並於 2024 年赴<a href=\"https://cse.hkust.edu.hk/\" target=\"_blank\" rel=\"noopener\">香港科技大學計算機科學及工程學系</a>訪問。本科期間，我有幸以<a href=\"https://www.ia.cas.cn/rcdw/jcqn/202404/t20240425_7131770.html\" target=\"_blank\" rel=\"noopener\">劉成林研究員</a>為學術導師，並擔任<a href=\"https://nsf.kw.beijing.gov.cn/bjnsfweb/\" target=\"_blank\" rel=\"noopener\">北京市自然科學基金</a>啟研計劃<strong>項目負責人</strong>（2023–2025），為該計劃首屆獲資助者之一。",
+    "hero.bio": "我是清華大學自動化系<a href=\"https://ivg.au.tsinghua.edu.cn/\" target=\"_blank\" rel=\"noopener\">智能視覺組</a>（IVG）的<strong>工學碩士研究生</strong>，修讀<strong>控制科學與工程 · 模式識別與智能系統方向</strong>（研究型，類近其他體系下的 MPhil），由<a href=\"https://www.au.tsinghua.edu.cn/info/1084/1699.htm\" target=\"_blank\" rel=\"noopener\">周傑教授</a>與<a href=\"https://www.au.tsinghua.edu.cn/info/1096/2329.htm\" target=\"_blank\" rel=\"noopener\">魯繼文教授</a>聯合指導。此前於 2025 年在中國科學院大學<a href=\"https://www.ucas.ac.cn\" target=\"_blank\" rel=\"noopener\">人工智能學院</a>取得<strong>工學學士學位（人工智能）</strong>，並於 2024 年赴<a href=\"https://cse.hkust.edu.hk/\" target=\"_blank\" rel=\"noopener\">香港科技大學計算機科學及工程學系</a>訪問。本科期間，我有幸以<a href=\"https://www.ia.cas.cn/rcdw/jcqn/202404/t20240425_7131770.html\" target=\"_blank\" rel=\"noopener\">劉成林研究員</a>為學術導師，並擔任<a href=\"https://nsf.kw.beijing.gov.cn/bjnsfweb/\" target=\"_blank\" rel=\"noopener\">北京市自然科學基金</a>啟研計劃<strong>項目負責人</strong>（2023–2025），為該計劃首屆獲資助者之一。",
     "hero.card": "清華大學 · 自動化系 · 智能視覺組",
     "hero.scroll": "向下捲動",
 
