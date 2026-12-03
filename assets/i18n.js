@@ -106,7 +106,7 @@ window.I18N = {
     "footer.disclaimer": "Similarity check passed: the only overlap with Prof. Shing-Tung Yau is \"Shing\" (5 characters), properly cited.",
     "footer.tease": "(The art on the right is pure abstraction; the real book, see you in 2027.)",
     "footer.langlabel": "Languages",
-    "footer.langs": "中文 · 粵語 · 福州話 · English (RP) · Deutsch&nbsp;<span class=\"lang-level\">(entry)</span>",
+    "footer.langs": "Chinese (Mandarin, Cantonese, Fuzhounese) · English (RP) · German&nbsp;<span class=\"lang-level\">(entry)</span>",
     "footer.credit": "Handcrafted with plain HTML & CSS; no template harmed.",
     "footer.top": "Back to top ↑",
     "chip.copied": "Copied ✓"
@@ -211,7 +211,7 @@ window.I18N = {
     "footer.disclaimer": "本站已通過查重：與丘成桐教授重複部分僅為 \"Shing\"（5 字符），已規範引用。",
     "footer.tease": "（右側純抽象，真書2027見。）",
     "footer.langlabel": "語言",
-    "footer.langs": "中文（普通話）· 粵語 · 福州話（閩東語）· 英語（RP）· 德語&nbsp;<span class=\"lang-level\">（初級）</span>",
+    "footer.langs": "中文（普通話、粵語、福州話）· 英語（RP）· 德語<span class=\"lang-level\">（初級）</span>",
     "footer.credit": "以純 HTML 與 CSS 手工打造，沒有模板受到傷害。",
     "footer.top": "回到頂部 ↑",
     "chip.copied": "已複製 ✓"
@@ -316,7 +316,7 @@ window.I18N = {
     "footer.disclaimer": "本站已通过查重：与丘成桐教授重复部分仅为 \"Shing\"（5 字符），已规范引用。",
     "footer.tease": "（右侧纯抽象，真书2027见。）",
     "footer.langlabel": "语言",
-    "footer.langs": "中文（普通话）· 粤语 · 福州话（闽东语）· 英语（RP）· 德语&nbsp;<span class=\"lang-level\">（初级）</span>",
+    "footer.langs": "中文（普通话、粤语、福州话）· 英语（RP）· 德语<span class=\"lang-level\">（初级）</span>",
     "footer.credit": "以纯 HTML 与 CSS 手工打造，没有模板受到伤害。",
     "footer.top": "回到顶部 ↑",
     "chip.copied": "已复制 ✓"
