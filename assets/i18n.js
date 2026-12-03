@@ -194,8 +194,8 @@ window.I18N = {
     "h2.badge": "最高級別",
     "h2.desc": "中華人民共和國教育部，中國科學院大學首位獲得者。",
 
-    "service.title": "學術服務與報告",
-    "service.label": "學術服務",
+    "service.title": "服務與報告",
+    "service.label": "服務",
     "talks.label": "學術報告",
     "sv1": "正式審稿人，<strong>ICCV25</strong>、<strong>TNNLS26</strong>、<strong>ICLR27</strong>",
     "sv3": "中國科學院大學吉林省本科招生組成員（2025）",
@@ -299,8 +299,8 @@ window.I18N = {
     "h2.badge": "最高级别",
     "h2.desc": "中华人民共和国教育部，中国科学院大学首位获得者。",
 
-    "service.title": "学术服务与报告",
-    "service.label": "学术服务",
+    "service.title": "服务与报告",
+    "service.label": "服务",
     "talks.label": "学术报告",
     "sv1": "正式审稿人，<strong>ICCV25</strong>、<strong>TNNLS26</strong>、<strong>ICLR27</strong>",
     "sv3": "中国科学院大学吉林省本科招生组成员（2025）",
