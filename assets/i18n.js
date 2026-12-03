@@ -31,7 +31,7 @@ window.I18N = {
     "news.2": "<span class=\"tag tag-award\">Award</span> Bachelor's thesis selected as <strong>Excellent Bachelor's Thesis</strong> at UCAS, ranked 2 / 70.",
     "news.3": "<span class=\"tag tag-conf\">Accept</span> One paper accepted to <strong>IJCAI 2025</strong> (CCF-A · 19.3% acceptance rate).",
     "news.4": "<span class=\"tag tag-conf tag-solid\">Oral</span> One paper accepted to <strong>AAAI 2025</strong> as <strong>Oral</strong> (CCF-A · 23.4% acceptance rate).",
-    "news.5": "<span class=\"tag tag-journal\">Journal</span> One paper accepted to <strong>Pattern Recognition</strong> (CAS Tier-1 · IF 7.5). <img class=\"gh-stars\" src=\"https://img.shields.io/badge/Citations-16-blue\" alt=\"Citations\" loading=\"lazy\" height=\"20\">",
+    "news.5": "<span class=\"tag tag-journal\">Journal</span> One paper accepted to <strong>Pattern Recognition</strong> (CAS Tier-1 Top · IF 7.5). <img class=\"gh-stars\" src=\"https://img.shields.io/badge/Citations-16-blue\" alt=\"Citations\" loading=\"lazy\" height=\"20\">",
 
     "pubs.title": "Selected Publications",
     "pubs.note": "* equal contribution · <span class=\"me-inline\">Shing Ho J. Lin</span> is me",
@@ -136,7 +136,7 @@ window.I18N = {
     "news.2": "<span class=\"tag tag-award\">獎項</span> 學士論文獲評中國科學院大學<strong>優秀本科畢業論文</strong>，排名 2 / 70。",
     "news.3": "<span class=\"tag tag-conf\">錄用</span> 論文獲 <strong>IJCAI 2025</strong> 錄用（CCF-A · 錄取率 19.3%）。",
     "news.4": "<span class=\"tag tag-conf tag-solid\">Oral</span> 論文獲 <strong>AAAI 2025</strong> 錄用並入選 <strong>口頭報告（Oral）</strong>（CCF-A · 錄取率 23.4%）。",
-    "news.5": "<span class=\"tag tag-journal\">期刊</span> 論文獲期刊 <strong>Pattern Recognition</strong> 錄用（中科院一區 · 影響因子 7.5）。 <img class=\"gh-stars\" src=\"https://img.shields.io/badge/Citations-16-blue\" alt=\"Citations\" loading=\"lazy\" height=\"20\">",
+    "news.5": "<span class=\"tag tag-journal\">期刊</span> 論文獲期刊 <strong>Pattern Recognition</strong> 錄用（中科院一區 Top · 影響因子 7.5）。 <img class=\"gh-stars\" src=\"https://img.shields.io/badge/Citations-16-blue\" alt=\"Citations\" loading=\"lazy\" height=\"20\">",
 
     "pubs.title": "精選論文",
     "pubs.note": "* 貢獻相同 · <span class=\"me-inline\">Shing Ho J. Lin</span> 為本人",
@@ -241,7 +241,7 @@ window.I18N = {
     "news.2": "<span class=\"tag tag-award\">奖项</span> 学士论文获评中国科学院大学<strong>优秀本科毕业论文</strong>，排名 2 / 70。",
     "news.3": "<span class=\"tag tag-conf\">录用</span> 论文被 <strong>IJCAI 2025</strong> 录用（CCF-A · 录取率 19.3%）。",
     "news.4": "<span class=\"tag tag-conf tag-solid\">Oral</span> 论文被 <strong>AAAI 2025</strong> 录用并入选<strong>口头报告（Oral）</strong>（CCF-A · 录取率 23.4%）。",
-    "news.5": "<span class=\"tag tag-journal\">期刊</span> 论文被期刊 <strong>Pattern Recognition</strong> 录用（中科院一区 · 影响因子 7.5）。 <img class=\"gh-stars\" src=\"https://img.shields.io/badge/Citations-16-blue\" alt=\"Citations\" loading=\"lazy\" height=\"20\">",
+    "news.5": "<span class=\"tag tag-journal\">期刊</span> 论文被期刊 <strong>Pattern Recognition</strong> 录用（中科院一区 Top · 影响因子 7.5）。 <img class=\"gh-stars\" src=\"https://img.shields.io/badge/Citations-16-blue\" alt=\"Citations\" loading=\"lazy\" height=\"20\">",
 
     "pubs.title": "精选论文",
     "pubs.note": "* 贡献相同 · <span class=\"me-inline\">Shing Ho J. Lin</span> 为本人",
