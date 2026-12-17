@@ -27,6 +27,7 @@ window.I18N = {
     "marquee.set": "Hyperbolic Geometry<i>◇</i>Geometric Deep Learning<i>◇</i>Representation Learning<i>◇</i>Equivariance<i>◇</i>4D Reconstruction<i>◇</i>Spatial Intelligence<i>◇</i>Matrix Manifolds<i>◇</i>Point Clouds<i>◇</i>Few-Shot Learning",
 
     "news.title": "News",
+    "news.0": "<span class=\"tag tag-conf\">Accept</span> Two papers accepted to <strong>ICLR</strong>.",
     "news.1": "<span class=\"tag tag-arxiv\">arXiv</span> New on arXiv: <a href=\"https://arxiv.org/abs/2607.22534\" target=\"_blank\" rel=\"noopener\"><em>SM4RT</em></a> (“Feedforward Geometry of Motion” paradigm), structured motion geometry for 4D reconstruction. <a class=\"news-sub\" href=\"https://wzzheng.net/SM4RT\" target=\"_blank\" rel=\"noopener\">Project page ↗</a> <img class=\"gh-stars\" src=\"https://img.shields.io/github/stars/wzzheng/SM4RT?style=social&label=Star\" alt=\"GitHub stars\" loading=\"lazy\" height=\"20\">",
     "news.2": "<span class=\"tag tag-award\">Award</span> Bachelor's thesis selected as <strong>Excellent Bachelor's Thesis</strong> at UCAS, ranked 2 / 70.",
     "news.3": "<span class=\"tag tag-conf\">Accept</span> One paper accepted to <strong>IJCAI 2025</strong> (CCF-A · 19.3% acceptance rate).",
@@ -134,6 +135,7 @@ window.I18N = {
     "marquee.set": "雙曲幾何<i>◇</i>幾何深度學習<i>◇</i>表徵學習<i>◇</i>等變性<i>◇</i>四維重建<i>◇</i>空間智能<i>◇</i>矩陣流形<i>◇</i>點雲<i>◇</i>小樣本學習",
 
     "news.title": "最新動態",
+    "news.0": "<span class=\"tag tag-conf\">接納</span> 兩篇論文獲 <strong>ICLR</strong> 接納。",
     "news.1": "<span class=\"tag tag-arxiv\">arXiv</span> 新發佈：<a href=\"https://arxiv.org/abs/2607.22534\" target=\"_blank\" rel=\"noopener\"><em>SM4RT</em></a>（“Feedforward Geometry of Motion”範式）已上載至 arXiv，面向四維重建的結構化運動幾何。<a class=\"news-sub\" href=\"https://wzzheng.net/SM4RT\" target=\"_blank\" rel=\"noopener\">項目主頁 ↗</a> <img class=\"gh-stars\" src=\"https://img.shields.io/github/stars/wzzheng/SM4RT?style=social&label=Star\" alt=\"GitHub stars\" loading=\"lazy\" height=\"20\">",
     "news.2": "<span class=\"tag tag-award\">獎項</span> 學士論文獲評為中國科學院大學<strong>優秀本科畢業論文</strong>，排名 2 / 70。",
     "news.3": "<span class=\"tag tag-conf\">接納</span> 論文獲 <strong>IJCAI 2025</strong> 接納（CCF-A · 接受率 19.3%）。",
@@ -241,6 +243,7 @@ window.I18N = {
     "marquee.set": "双曲几何<i>◇</i>几何深度学习<i>◇</i>表征学习<i>◇</i>等变性<i>◇</i>四维重建<i>◇</i>空间智能<i>◇</i>矩阵流形<i>◇</i>点云<i>◇</i>小样本学习",
 
     "news.title": "最新动态",
+    "news.0": "<span class=\"tag tag-conf\">录用</span> 两篇论文被 <strong>ICLR</strong> 录用。",
     "news.1": "<span class=\"tag tag-arxiv\">arXiv</span> 新发布：<a href=\"https://arxiv.org/abs/2607.22534\" target=\"_blank\" rel=\"noopener\"><em>SM4RT</em></a>（“Feedforward Geometry of Motion”范式）已上线 arXiv，面向四维重建的结构化运动几何。<a class=\"news-sub\" href=\"https://wzzheng.net/SM4RT\" target=\"_blank\" rel=\"noopener\">项目主页 ↗</a> <img class=\"gh-stars\" src=\"https://img.shields.io/github/stars/wzzheng/SM4RT?style=social&label=Star\" alt=\"GitHub stars\" loading=\"lazy\" height=\"20\">",
     "news.2": "<span class=\"tag tag-award\">奖项</span> 学士论文获评中国科学院大学<strong>优秀本科毕业论文</strong>，排名 2 / 70。",
     "news.3": "<span class=\"tag tag-conf\">录用</span> 论文被 <strong>IJCAI 2025</strong> 录用（CCF-A · 录取率 19.3%）。",
