@@ -239,6 +239,37 @@
             </div>
           </li>
 
+          <li class="pub-card reveal">
+            <div class="pub-meta">
+              <span class="pub-year">2027</span>
+              <span class="pub-badge badge-conf">ICLR 2027</span>
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">EVGT: Embodied Visual Geometry Transformer</h3>
+              <p class="pub-authors">Yutong Huang, Dong Zhuo, Wenzhao Zheng, <span class="me">Shing Ho J. Lin</span>, Yunpeng Zhang, Yi Wu, Jiwen Lu</p>
+              <p class="pub-note-line">A metric-scale geometry foundation model for robot video, recovering scene geometry, dense 3D tracks, and object states in a shared reference frame.</p>
+              <figure class="pub-figure">
+                <img src="images/pub-evgt.jpg" alt="EVGT teaser: embodied visual geometry perception with canonical point cloud, 3D tracks, 6D pose, and object bounding box." loading="lazy" width="1600" height="904">
+              </figure>
+              <div class="pub-links">
+                <a class="mini-link" href="assets/EVGT_Teaser.pdf" target="_blank" rel="noopener">Teaser PDF<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+              </div>
+              <details class="pub-abs">
+                <summary data-i18n="abs.label">Abstract</summary>
+                <div><p>3D reconstruction is fundamental to robotic perception, providing the spatial structure needed to understand scenes and object motion. Despite recent progress in visual geometry foundation models, a unified geometry foundation model tailored to robotic scenes remains lacking. To address this gap, we propose an Embodied Visual Geometry Transformer (EVGT), a metric-scale geometry foundation model for robot video that integrates multi-view observations to recover scene geometry with the motion and 6D pose of the object of interest. From RGB observations, EVGT predicts camera poses, metric depth, point maps, and dense 3D tracks together with 6D pose, size, oriented box, mask, and visibility of the object across time in a shared reference frame. We extract visual tokens from RGB observations and augment them with object queries, with optional prompt tokens for target specification. A spatiotemporal transformer models interactions among these tokens across views and frames, and multiple prediction heads decode the resulting features into scene geometry, 3D motion, and object states. We adopt a two-stage training strategy that combines heterogeneous scene-geometry supervision with partially labeled object-state data. We report point-map, depth, and camera-pose results on six robot-operation datasets, dynamic 3D tracking on four core datasets, and object-center and rotation diagnostics on six object datasets. In downstream closed-loop manipulation, π0.5 trained with frozen EVGT features reaches 87.22% success on LIBERO-Plus and 66.56% on RoboCasa24, compared with 84.67% for the LIBERO-Plus π0.5 starting policy and 55.1% for a RoboCasa fine-tuned RGB-only π0.5 baseline.</p></div>
+              </details>
+              <details class="pub-abs pub-bib">
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{huang2027evgt,
+  title={EVGT: Embodied Visual Geometry Transformer},
+  author={Huang, Yutong and Zhuo, Dong and Zheng, Wenzhao and Lin, Shing Ho J. and Zhang, Yunpeng and Wu, Yi and Lu, Jiwen},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027}
+}</pre>
+              </details>
+            </div>
+          </li>
+
           <!-- 书籍卡片（暂隐藏，恢复时取消注释）
           <li class="pub-card reveal">
             <div class="pub-meta">
