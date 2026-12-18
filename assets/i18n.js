@@ -28,11 +28,11 @@ window.I18N = {
 
     "news.title": "News",
     "news.0": "<span class=\"tag tag-conf\">Accept</span> Two papers accepted to <strong>ICLR 2027</strong> (CCF-A · 24.0% acceptance rate).",
-    "news.1": "<span class=\"tag tag-arxiv\">arXiv</span> New on arXiv: <a href=\"https://arxiv.org/abs/2607.22534\" target=\"_blank\" rel=\"noopener\"><em>SM4RT</em></a> (“Feedforward Geometry of Motion” paradigm), structured motion geometry for 4D reconstruction. <a class=\"news-sub\" href=\"https://wzzheng.net/SM4RT\" target=\"_blank\" rel=\"noopener\">Project page ↗</a> <img class=\"gh-stars\" src=\"https://img.shields.io/github/stars/wzzheng/SM4RT?style=social&label=Star\" alt=\"GitHub stars\" loading=\"lazy\" height=\"20\">",
+    "news.1": "<span class=\"tag tag-arxiv\">arXiv</span> New on arXiv: <a href=\"https://arxiv.org/abs/2607.22534\" target=\"_blank\" rel=\"noopener\"><em>SM4RT</em></a> (“Feedforward Geometry of Motion” paradigm), structured motion geometry for 4D reconstruction. <a class=\"news-sub\" href=\"https://wzzheng.net/SM4RT\" target=\"_blank\" rel=\"noopener\">Project page ↗</a> <img class=\"gh-stars\" src=\"https://img.shields.io/github/stars/wzzheng/SM4RT?style=social&label=Star\" alt=\"GitHub stars\" loading=\"lazy\" height=\"20\"> <a href=\"https://www.semanticscholar.org/paper/465884da583f2bf5680b55daf0eb38e181789011\" target=\"_blank\" rel=\"noopener\" title=\"SM4RT on Semantic Scholar\"><img class=\"gh-stars\" src=\"https://img.shields.io/badge/Citations-14-blue\" alt=\"Citations of SM4RT\" loading=\"lazy\" height=\"20\"></a>",
     "news.2": "<span class=\"tag tag-award\">Award</span> Bachelor's thesis selected as <strong>Excellent Bachelor's Thesis</strong> at UCAS, ranked 2 / 70.",
     "news.3": "<span class=\"tag tag-conf\">Accept</span> One paper accepted to <strong>IJCAI 2025</strong> (CCF-A · 19.3% acceptance rate).",
     "news.4": "<span class=\"tag tag-conf tag-solid\">Oral</span> One paper accepted to <strong>AAAI 2025</strong> as <strong>Oral</strong> (CCF-A · 23.4% acceptance rate).",
-    "news.5": "<span class=\"tag tag-journal\">Journal</span> One paper accepted to <strong>Pattern Recognition</strong> (CAS Tier-1 Top · IF 7.5). <img class=\"gh-stars\" src=\"https://img.shields.io/badge/Citations-16-blue\" alt=\"Citations\" loading=\"lazy\" height=\"20\">",
+    "news.5": "<span class=\"tag tag-journal\">Journal</span> One paper accepted to <strong>Pattern Recognition</strong> (CAS Tier-1 Top · IF 7.5). <img class=\"gh-stars\" src=\"https://img.shields.io/badge/Citations-21-blue\" alt=\"Citations\" loading=\"lazy\" height=\"20\">",
 
     "pubs.title": "Selected Publications",
     "pubs.note": "* equal contribution · <span class=\"me-inline\">Shing Ho J. Lin</span> is me",
@@ -136,11 +136,11 @@ window.I18N = {
 
     "news.title": "最新動態",
     "news.0": "<span class=\"tag tag-conf\">接納</span> 兩篇論文獲 <strong>ICLR 2027</strong> 接納（CCF-A · 接受率 24.0%）。",
-    "news.1": "<span class=\"tag tag-arxiv\">arXiv</span> 新發佈：<a href=\"https://arxiv.org/abs/2607.22534\" target=\"_blank\" rel=\"noopener\"><em>SM4RT</em></a>（“Feedforward Geometry of Motion”範式）已上載至 arXiv，面向四維重建的結構化運動幾何。<a class=\"news-sub\" href=\"https://wzzheng.net/SM4RT\" target=\"_blank\" rel=\"noopener\">項目主頁 ↗</a> <img class=\"gh-stars\" src=\"https://img.shields.io/github/stars/wzzheng/SM4RT?style=social&label=Star\" alt=\"GitHub stars\" loading=\"lazy\" height=\"20\">",
+    "news.1": "<span class=\"tag tag-arxiv\">arXiv</span> 新發佈：<a href=\"https://arxiv.org/abs/2607.22534\" target=\"_blank\" rel=\"noopener\"><em>SM4RT</em></a>（“Feedforward Geometry of Motion”範式）已上載至 arXiv，面向四維重建的結構化運動幾何。<a class=\"news-sub\" href=\"https://wzzheng.net/SM4RT\" target=\"_blank\" rel=\"noopener\">項目主頁 ↗</a> <img class=\"gh-stars\" src=\"https://img.shields.io/github/stars/wzzheng/SM4RT?style=social&label=Star\" alt=\"GitHub stars\" loading=\"lazy\" height=\"20\"> <a href=\"https://www.semanticscholar.org/paper/465884da583f2bf5680b55daf0eb38e181789011\" target=\"_blank\" rel=\"noopener\" title=\"SM4RT on Semantic Scholar\"><img class=\"gh-stars\" src=\"https://img.shields.io/badge/Citations-14-blue\" alt=\"Citations of SM4RT\" loading=\"lazy\" height=\"20\"></a>",
     "news.2": "<span class=\"tag tag-award\">獎項</span> 學士論文獲評為中國科學院大學<strong>優秀本科畢業論文</strong>，排名 2 / 70。",
     "news.3": "<span class=\"tag tag-conf\">接納</span> 論文獲 <strong>IJCAI 2025</strong> 接納（CCF-A · 接受率 19.3%）。",
     "news.4": "<span class=\"tag tag-conf tag-solid\">Oral</span> 論文獲 <strong>AAAI 2025</strong> 接納並入選 <strong>口頭報告（Oral）</strong>（CCF-A · 接受率 23.4%）。",
-    "news.5": "<span class=\"tag tag-journal\">期刊</span> 論文獲期刊 <strong>Pattern Recognition</strong> 接納（中科院一區 Top · 影響因子 7.5）。 <img class=\"gh-stars\" src=\"https://img.shields.io/badge/Citations-16-blue\" alt=\"Citations\" loading=\"lazy\" height=\"20\">",
+    "news.5": "<span class=\"tag tag-journal\">期刊</span> 論文獲期刊 <strong>Pattern Recognition</strong> 接納（中科院一區 Top · 影響因子 7.5）。 <img class=\"gh-stars\" src=\"https://img.shields.io/badge/Citations-21-blue\" alt=\"Citations\" loading=\"lazy\" height=\"20\">",
 
     "pubs.title": "精選論文",
     "pubs.note": "* 貢獻相同 · <span class=\"me-inline\">Shing Ho J. Lin</span> 為本人",
@@ -244,11 +244,11 @@ window.I18N = {
 
     "news.title": "最新动态",
     "news.0": "<span class=\"tag tag-conf\">录用</span> 两篇论文被 <strong>ICLR 2027</strong> 录用（CCF-A · 录取率 24.0%）。",
-    "news.1": "<span class=\"tag tag-arxiv\">arXiv</span> 新发布：<a href=\"https://arxiv.org/abs/2607.22534\" target=\"_blank\" rel=\"noopener\"><em>SM4RT</em></a>（“Feedforward Geometry of Motion”范式）已上线 arXiv，面向四维重建的结构化运动几何。<a class=\"news-sub\" href=\"https://wzzheng.net/SM4RT\" target=\"_blank\" rel=\"noopener\">项目主页 ↗</a> <img class=\"gh-stars\" src=\"https://img.shields.io/github/stars/wzzheng/SM4RT?style=social&label=Star\" alt=\"GitHub stars\" loading=\"lazy\" height=\"20\">",
+    "news.1": "<span class=\"tag tag-arxiv\">arXiv</span> 新发布：<a href=\"https://arxiv.org/abs/2607.22534\" target=\"_blank\" rel=\"noopener\"><em>SM4RT</em></a>（“Feedforward Geometry of Motion”范式）已上线 arXiv，面向四维重建的结构化运动几何。<a class=\"news-sub\" href=\"https://wzzheng.net/SM4RT\" target=\"_blank\" rel=\"noopener\">项目主页 ↗</a> <img class=\"gh-stars\" src=\"https://img.shields.io/github/stars/wzzheng/SM4RT?style=social&label=Star\" alt=\"GitHub stars\" loading=\"lazy\" height=\"20\"> <a href=\"https://www.semanticscholar.org/paper/465884da583f2bf5680b55daf0eb38e181789011\" target=\"_blank\" rel=\"noopener\" title=\"SM4RT on Semantic Scholar\"><img class=\"gh-stars\" src=\"https://img.shields.io/badge/Citations-14-blue\" alt=\"Citations of SM4RT\" loading=\"lazy\" height=\"20\"></a>",
     "news.2": "<span class=\"tag tag-award\">奖项</span> 学士论文获评中国科学院大学<strong>优秀本科毕业论文</strong>，排名 2 / 70。",
     "news.3": "<span class=\"tag tag-conf\">录用</span> 论文被 <strong>IJCAI 2025</strong> 录用（CCF-A · 录取率 19.3%）。",
     "news.4": "<span class=\"tag tag-conf tag-solid\">Oral</span> 论文被 <strong>AAAI 2025</strong> 录用并入选<strong>口头报告（Oral）</strong>（CCF-A · 录取率 23.4%）。",
-    "news.5": "<span class=\"tag tag-journal\">期刊</span> 论文被期刊 <strong>Pattern Recognition</strong> 录用（中科院一区 Top · 影响因子 7.5）。 <img class=\"gh-stars\" src=\"https://img.shields.io/badge/Citations-16-blue\" alt=\"Citations\" loading=\"lazy\" height=\"20\">",
+    "news.5": "<span class=\"tag tag-journal\">期刊</span> 论文被期刊 <strong>Pattern Recognition</strong> 录用（中科院一区 Top · 影响因子 7.5）。 <img class=\"gh-stars\" src=\"https://img.shields.io/badge/Citations-21-blue\" alt=\"Citations\" loading=\"lazy\" height=\"20\">",
 
     "pubs.title": "精选论文",
     "pubs.note": "* 贡献相同 · <span class=\"me-inline\">Shing Ho J. Lin</span> 为本人",
