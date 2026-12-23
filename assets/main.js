@@ -25,40 +25,6 @@
     });
   }
 
-  /* ---------- Live Semantic Scholar citation counts ---------- */
-  var s2Counts = {};
-  var s2Failed = {};
-  function fillCiteCounts() {
-    var els = document.querySelectorAll("[data-s2-id]");
-    for (var i = 0; i < els.length; i++) {
-      var id = els[i].getAttribute("data-s2-id");
-      els[i].textContent =
-        (s2Counts[id] != null) ? String(s2Counts[id]) : (s2Failed[id] ? "–" : "…");
-    }
-  }
-  function fetchCiteCounts() {
-    var seen = {};
-    var els = document.querySelectorAll("[data-s2-id]");
-    for (var i = 0; i < els.length; i++) {
-      var id = els[i].getAttribute("data-s2-id");
-      if (!id || seen[id]) continue;
-      seen[id] = true;
-      (function (pid) {
-        fetch("https://api.semanticscholar.org/graph/v1/paper/" + pid + "?fields=citationCount")
-          .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-          .then(function (d) {
-            if (d && typeof d.citationCount === "number") {
-              s2Counts[pid] = d.citationCount;
-            } else {
-              s2Failed[pid] = true;
-            }
-            fillCiteCounts();
-          })
-          .catch(function () { s2Failed[pid] = true; fillCiteCounts(); });
-      })(id);
-    }
-  }
-
   /* ---------- Language ---------- */
   function currentLang() {
     var l = doc.lang;
@@ -92,11 +58,9 @@
       btns[k].setAttribute("aria-pressed", active ? "true" : "false");
     }
     try { localStorage.setItem("lang", lang); } catch (e) {}
-    fillCiteCounts();
   }
 
   applyLang(currentLang());
-  fetchCiteCounts();
 
   var langBtns = document.querySelectorAll(".lang-switch [data-lang]");
   for (var b = 0; b < langBtns.length; b++) {

@@ -506,15 +506,6 @@ html[lang^="zh"] .fact-label { font-size: 11px; }
 }
 html[lang^="zh"] .pub-impact { font-size: 12px; }
 .pub-impact .imp-label { color: var(--accent); font-weight: 500; }
-.s2-badge {
-  display: inline-block; vertical-align: -4px; box-sizing: border-box;
-  height: 20px; padding: 0 7px; border-radius: 4px;
-  background: #007ec6; color: #fff;
-  font-family: var(--font-mono); font-size: 11px; line-height: 20px;
-  letter-spacing: .01em; white-space: nowrap;
-}
-.s2-badge .cite-count { font-weight: 500; }
-.pub-impact strong { color: var(--ink); font-weight: 600; }
 .pub-impact a { color: var(--accent); text-decoration-color: var(--accent-40); }
 .pub-impact a:hover { color: var(--accent-deep); text-decoration-color: var(--accent-deep); }
 
