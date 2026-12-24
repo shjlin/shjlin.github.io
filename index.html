@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=202612241400">
+  <link rel="stylesheet" href="assets/style.css?v=202612241430">
   <script>/* set language before first paint */
   try {
     var p = localStorage.getItem('lang');
@@ -202,12 +202,15 @@
 
         <ol class="pub-list">
 
-          <li class="pub-card featured reveal">
-            <div class="pub-meta">
-              <span class="pub-year">2027</span>
-              <span class="pub-badge badge-conf">ICLR 2027</span>
-            </div>
+          <li class="pub-card has-figure featured reveal">
+            <figure class="pub-figure">
+              <img src="images/pub-sm4rt.jpg" alt="SM4RT teaser: structured motion geometry for 4D reconstruction" loading="lazy" width="1600" height="836">
+            </figure>
             <div class="pub-body">
+              <div class="pub-meta">
+                <span class="pub-year">2027</span>
+                <span class="pub-badge badge-conf">ICLR 2027</span>
+              </div>
               <p class="pub-flag"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg><span data-i18n="pub.flag">New Paradigm</span></p>
               <h3 class="pub-title">SM4RT: Learning Structured Motion Geometry for 4D Reconstruction</h3>
               <p class="pub-authors">
@@ -216,9 +219,6 @@
               </p>
               <p class="pub-note-line" data-i18n="pub.n1.note">Humans read motion from sparse kinematic cues at the level of objects and parts; displacements are never isolated either: each is constrained to a valid rigid-body motion, a geometry known as a fiber bundle. Decomposed fully feed-forward into structured latent bases for parsimonious, interpretable 4D perception.</p>
               <p class="pub-impact" data-i18n-html="pub.n1.impact"><b class="imp-label">Follow-up</b> · <strong>United Imaging Healthcare</strong>'s endoscopic 4D foundation model <a href="https://openreview.net/forum?id=Y0HJnuGgus" target="_blank" rel="noopener">SCOPE-4D</a> (ICLR 2027) is built upon this work; it is cited by VGGM-Nexus, ARROW, Kosmo-GFM, and others.</p>
-              <figure class="pub-figure">
-                <img src="images/pub-sm4rt.jpg" alt="SM4RT teaser: structured motion geometry for 4D reconstruction" loading="lazy" width="1600" height="836">
-              </figure>
               <div class="pub-links">
                 <a class="mini-link" href="https://arxiv.org/abs/2607.22534" target="_blank" rel="noopener">arXiv<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
                 <a class="mini-link" href="https://wzzheng.net/SM4RT" target="_blank" rel="noopener"><span data-i18n="pub.link.project">Project</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
@@ -239,18 +239,18 @@
             </div>
           </li>
 
-          <li class="pub-card reveal">
-            <div class="pub-meta">
-              <span class="pub-year">2027</span>
-              <span class="pub-badge badge-conf">ICLR 2027</span>
-            </div>
+          <li class="pub-card has-figure reveal">
+            <figure class="pub-figure">
+              <img src="images/pub-evgt.jpg" alt="EVGT teaser: embodied visual geometry perception with canonical point cloud, 3D tracks, 6D pose, and object bounding box." loading="lazy" width="1600" height="904">
+            </figure>
             <div class="pub-body">
+              <div class="pub-meta">
+                <span class="pub-year">2027</span>
+                <span class="pub-badge badge-conf">ICLR 2027</span>
+              </div>
               <h3 class="pub-title">EVGT: Embodied Visual Geometry Transformer</h3>
               <p class="pub-authors">Yutong Huang, Dong Zhuo, Wenzhao Zheng, <span class="me">Shing Ho J. Lin</span>, Yunpeng Zhang, Yi Wu, Jiwen Lu</p>
               <p class="pub-note-line" data-i18n="pub.e1.note">A metric-scale geometry foundation model for robot video, recovering scene geometry, dense 3D tracks, and object states in a shared reference frame.</p>
-              <figure class="pub-figure">
-                <img src="images/pub-evgt.jpg" alt="EVGT teaser: embodied visual geometry perception with canonical point cloud, 3D tracks, 6D pose, and object bounding box." loading="lazy" width="1600" height="904">
-              </figure>
               <details class="pub-abs">
                 <summary data-i18n="abs.label">Abstract</summary>
                 <div><p>3D reconstruction is fundamental to robotic perception, providing the spatial structure needed to understand scenes and object motion. Despite recent progress in visual geometry foundation models, a unified geometry foundation model tailored to robotic scenes remains lacking. To address this gap, we propose an Embodied Visual Geometry Transformer (EVGT), a metric-scale geometry foundation model for robot video that integrates multi-view observations to recover scene geometry with the motion and 6D pose of the object of interest. From RGB observations, EVGT predicts camera poses, metric depth, point maps, and dense 3D tracks together with 6D pose, size, oriented box, mask, and visibility of the object across time in a shared reference frame. We extract visual tokens from RGB observations and augment them with object queries, with optional prompt tokens for target specification. A spatiotemporal transformer models interactions among these tokens across views and frames, and multiple prediction heads decode the resulting features into scene geometry, 3D motion, and object states. We adopt a two-stage training strategy that combines heterogeneous scene-geometry supervision with partially labeled object-state data. We report point-map, depth, and camera-pose results on six robot-operation datasets, dynamic 3D tracking on four core datasets, and object-center and rotation diagnostics on six object datasets. In downstream closed-loop manipulation, π0.5 trained with frozen EVGT features reaches 87.22% success on LIBERO-Plus and 66.56% on RoboCasa24, compared with 84.67% for the LIBERO-Plus π0.5 starting policy and 55.1% for a RoboCasa fine-tuned RGB-only π0.5 baseline.</p></div>
@@ -268,35 +268,35 @@
           </li>
 
           <!-- 书籍卡片（暂隐藏，恢复时取消注释）
-          <li class="pub-card reveal">
-            <div class="pub-meta">
-              <span class="pub-year">2026</span>
-              <span class="pub-badge badge-book" data-i18n="pub.book.badge">Book · Forthcoming</span>
-            </div>
+          <li class="pub-card has-figure reveal">
+            <figure class="pub-figure pub-cover">
+              <img src="images/pub-book-cover.jpg" alt="Optimization Algorithms on Matrix Manifolds cover" loading="lazy" width="410" height="622">
+            </figure>
             <div class="pub-body">
+              <div class="pub-meta">
+                <span class="pub-year">2026</span>
+                <span class="pub-badge badge-book" data-i18n="pub.book.badge">Book · Forthcoming</span>
+              </div>
               <h3 class="pub-title" data-i18n="pub.book.title">Optimization Algorithms on Matrix Manifolds (Chinese translation)</h3>
               <p class="pub-authors" data-i18n-html="pub.book.translators">Translated by Xian Wei (ECNU), Hao Shen (TU Munich), <span class="me">Shing Ho J. Lin</span> (UCAS)</p>
               <p class="pub-note-line" data-i18n-html="pub.book.info">Original by P.-A. Absil, R. Mahony &amp; R. Sepulchre · Princeton University Press, 2008<br>Chinese edition: China Machine Press, 2026 (forthcoming)</p>
-              <figure class="pub-figure pub-cover">
-                <img src="images/pub-book-cover.jpg" alt="Optimization Algorithms on Matrix Manifolds cover" loading="lazy" width="410" height="622">
-              </figure>
             </div>
           </li>
           -->
 
-          <li class="pub-card reveal">
-            <div class="pub-meta">
-              <span class="pub-year">2025</span>
-              <span class="pub-badge badge-conf">IJCAI · CCF-A</span>
-            </div>
+          <li class="pub-card has-figure reveal">
+            <figure class="pub-figure">
+              <img src="images/pub-pddformer.jpg" alt="PDDFormer and WPDDFormer architecture" loading="lazy" width="1537" height="632">
+            </figure>
             <div class="pub-body">
+              <div class="pub-meta">
+                <span class="pub-year">2025</span>
+                <span class="pub-badge badge-conf">IJCAI · CCF-A</span>
+              </div>
               <h3 class="pub-title">PDDFormer: Pairwise Distance Distribution Graph Transformer for Crystal Material Property Prediction</h3>
               <p class="pub-authors">Xiangxiang Shen, Zheng Wan, Lingfeng Wen, Licheng Sun, Jian Yang, Xuan Tang, <span class="me">Shing-Ho J. Lin</span>, Xiao He, Mingsong Chen, Xian Wei</p>
               <p class="pub-note-line" data-i18n="pub.n2.note">Thermal vibrations break the translational symmetry of lattices; atom-weighted and unit-cell PDD descriptors keep crystal graphs continuous under perturbation.</p>
               <p class="pub-impact" data-i18n-html="pub.n2.impact"><b class="imp-label">Follow-up</b> · cited by the ACM Computing Surveys survey <a href="https://dl.acm.org/doi/10.1145/3794853" target="_blank" rel="noopener"><i>Crystalline material discovery in the era of artificial intelligence</i></a>.</p>
-              <figure class="pub-figure">
-                <img src="images/pub-pddformer.jpg" alt="PDDFormer and WPDDFormer architecture" loading="lazy" width="1537" height="632">
-              </figure>
               <div class="pub-links">
                 <a class="mini-link" href="https://ijcai.org/proceedings/2025/859" target="_blank" rel="noopener">IJCAI Proceedings<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
               </div>
@@ -316,19 +316,19 @@
             </div>
           </li>
 
-          <li class="pub-card reveal">
-            <div class="pub-meta">
-              <span class="pub-year">2025</span>
-              <span class="pub-badge badge-conf badge-solid">AAAI · Oral</span>
-            </div>
+          <li class="pub-card has-figure reveal">
+            <figure class="pub-figure">
+              <img src="images/pub-rrenet.jpg" alt="RRENet architecture with learnable G-Biases" loading="lazy" width="1235" height="584">
+            </figure>
             <div class="pub-body">
+              <div class="pub-meta">
+                <span class="pub-year">2025</span>
+                <span class="pub-badge badge-conf badge-solid">AAAI · Oral</span>
+              </div>
               <h3 class="pub-title">Relaxed Rotational Equivariance via G-Biases in Vision</h3>
               <p class="pub-authors">Z. Wu, Y. Liu, L. Sun, J. Yang, H. Dong, <span class="me">Shing Ho J. Lin</span>, X. Tang, J. Mi, B. Jin, X. Wei</p>
               <p class="pub-note-line" data-i18n="pub.n3.note">Symmetry breaking is a cornerstone of physics and the norm of real vision. Learnable G-Biases relax strict group constraints so equivariant networks can face reality.</p>
               <p class="pub-impact" data-i18n-html="pub.n3.impact"><b class="imp-label">Follow-up</b> · the idea is further elaborated in the ICLR 2026 paper <a href="https://openreview.net/forum?id=ncOJYFcleS" target="_blank" rel="noopener"><i>Achieving approximate symmetry is exponentially easier than exact symmetry</i></a>.</p>
-              <figure class="pub-figure">
-                <img src="images/pub-rrenet.jpg" alt="RRENet architecture with learnable G-Biases" loading="lazy" width="1235" height="584">
-              </figure>
               <div class="pub-links">
                 <a class="mini-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/32922" target="_blank" rel="noopener">AAAI Proceedings<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
               </div>
@@ -349,19 +349,19 @@
             </div>
           </li>
 
-          <li class="pub-card reveal">
-            <div class="pub-meta">
-              <span class="pub-year">2025</span>
-              <span class="pub-badge badge-journal">Pattern Recognition</span>
-            </div>
+          <li class="pub-card has-figure reveal">
+            <figure class="pub-figure">
+              <img src="images/pub-hpr.jpg" alt="Architecture of Hyperbolic Prototype Rectification (HPR)" loading="lazy" width="1600" height="533">
+            </figure>
             <div class="pub-body">
+              <div class="pub-meta">
+                <span class="pub-year">2025</span>
+                <span class="pub-badge badge-journal">Pattern Recognition</span>
+              </div>
               <h3 class="pub-title">Hyperbolic Prototype Rectification for Few-Shot 3D Point Cloud Classification</h3>
               <p class="pub-authors">Y.-Z. Feng<sup>*</sup>, <span class="me">Shing Ho J. Lin</span><sup>*</sup>, X. Tang, M.-Y. Wang, J.-Z. Zheng, Z.-Y. He, Z.-Y. Pang, J. Yang, M.-S. Chen, X. Wei</p>
               <p class="pub-note-line" data-i18n="pub.n4.note">Point-cloud categories form hierarchies that Euclidean features cannot capture; hyperbolic prototypes encode that structure, rectifying few-shot 3D classification without a single extra parameter.</p>
               <p class="pub-impact" data-i18n-html="pub.n4.impact"><b class="imp-label">Follow-up</b> · cited by the ACM Computing Surveys survey <a href="https://dl.acm.org/doi/10.1145/3790093" target="_blank" rel="noopener"><i>Few-shot learning in video and 3D object detection: a survey</i></a>.</p>
-              <figure class="pub-figure">
-                <img src="images/pub-hpr.jpg" alt="Architecture of Hyperbolic Prototype Rectification (HPR)" loading="lazy" width="1600" height="533">
-              </figure>
               <div class="pub-links">
                 <a class="mini-link" href="https://doi.org/10.1016/j.patcog.2024.111042" target="_blank" rel="noopener">DOI<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
                 <a class="mini-link" href="https://github.com/Jonathan-UCAS/HPR" target="_blank" rel="noopener"><span data-i18n="pub.link.code">Code</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>

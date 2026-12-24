@@ -443,6 +443,9 @@ html[data-theme="dark"] .icon-moon { display: block; }
   transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s;
 }
 .pub-body { min-width: 0; }
+.pub-card.has-figure { grid-template-columns: 210px minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+.pub-card.has-figure > .pub-figure { margin: 0; align-self: start; }
+.pub-card.has-figure .pub-meta { flex-direction: row; align-items: center; gap: .75rem; }
 .proj-facts { display: flex; flex-wrap: wrap; gap: 1.2rem 2.8rem; margin-top: .9rem; }
 .fact-label {
   display: block;
@@ -759,6 +762,9 @@ html[lang^="zh"] .footer-note { font-size: 12px; }
 
 @media (max-width: 860px) {
   .pub-card { grid-template-columns: 1fr; gap: .9rem; padding: 1.5rem; }
+  .pub-card.has-figure { grid-template-columns: 1fr; gap: .9rem; }
+  .pub-card.has-figure > .pub-figure { width: 100%; height: auto; max-height: 230px; }
+  .pub-card.has-figure > .pub-figure img { height: auto; max-height: 230px; }
   .pub-meta { flex-direction: row; align-items: center; gap: 1rem; }
   .pub-year { font-size: 1.2rem; }
   .journey-grid, .service-grid { grid-template-columns: 1fr; }
