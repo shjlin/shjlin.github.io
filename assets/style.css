@@ -443,8 +443,9 @@ html[data-theme="dark"] .icon-moon { display: block; }
   transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s;
 }
 .pub-body { min-width: 0; }
-.pub-card.has-figure { grid-template-columns: 210px minmax(0, 1fr); gap: 1.5rem; align-items: start; }
-.pub-card.has-figure > .pub-figure { margin: 0; align-self: start; }
+.pub-card.has-figure { grid-template-columns: 320px minmax(0, 1fr); gap: 2rem; align-items: center; }
+.pub-card.has-figure > .pub-figure { width: 100%; height: auto; margin: 0; align-self: center; }
+.pub-card.has-figure > .pub-figure img { height: auto; }
 .pub-card.has-figure .pub-meta { flex-direction: row; align-items: center; gap: .75rem; }
 .proj-facts { display: flex; flex-wrap: wrap; gap: 1.2rem 2.8rem; margin-top: .9rem; }
 .fact-label {
