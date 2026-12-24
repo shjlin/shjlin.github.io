@@ -102,7 +102,7 @@ window.I18N = {
     "sv5": "Certified Mentor for Emergency Aid, Foundation of UCAS",
     "talk.tag": "Online Talk",
     "talk.title": "Recent Advances of Geometric Deep Learning",
-    "talk.meta": "Invited by Prof. Hong Qiao's Group, MAIS · Dec 2024",
+    "talk.meta": "Invited by a group at MAIS · Dec 2024",
     "talk.desc": "A review of recent advances in geometric deep learning, with a systematic summary of our group's works.",
 
     "footer.kicker": "Get in touch",
@@ -211,7 +211,7 @@ window.I18N = {
     "sv5": "中國科學院大學教育基金會認證急救導師",
     "talk.tag": "網上講座",
     "talk.title": "幾何深度學習的最新進展",
-    "talk.meta": "MAIS 喬紅研究組邀請 · 2024 年 12 月",
+    "talk.meta": "MAIS 某組邀請 · 2024 年 12 月",
     "talk.desc": "回顧幾何深度學習的最新進展，並有系統地總結過往的研究工作。",
 
     "footer.kicker": "聯絡我",
@@ -320,7 +320,7 @@ window.I18N = {
     "sv5": "中国科学院大学教育基金会认证急救导师",
     "talk.tag": "线上报告",
     "talk.title": "几何深度学习的最新进展",
-    "talk.meta": "MAIS 乔红课题组邀请 · 2024 年 12 月",
+    "talk.meta": "MAIS 某组邀请 · 2024 年 12 月",
     "talk.desc": "回顾几何深度学习的最新进展，并系统总结我们过往的研究工作。",
 
     "footer.kicker": "联系我",
