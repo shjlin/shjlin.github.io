@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=202612241500">
+  <link rel="stylesheet" href="assets/style.css?v=202612241700">
   <script>/* set language before first paint */
   try {
     var p = localStorage.getItem('lang');
@@ -46,7 +46,7 @@
   <header class="nav" id="top">
     <div class="nav-inner">
       <a class="wordmark" href="#top" aria-label="Back to top">Shing Ho <span class="wordmark-dot">J.</span> Lin</a>
-      <nav class="nav-links" aria-label="Sections">
+      <nav class="nav-links" id="navLinks" aria-label="Sections">
         <a href="#home" data-i18n="nav.about">About</a>
         <a href="#pubs" data-i18n="nav.pubs">Publications</a>
         <a href="#wp" data-i18n="nav.wp">Working Papers</a>
@@ -64,6 +64,9 @@
         <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
           <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.2 5.2l1.7 1.7M17.1 17.1l1.7 1.7M18.8 5.2l-1.7 1.7M6.9 17.1l-1.7 1.7"/></svg>
           <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 13.2A8.3 8.3 0 1 1 10.8 3.6a6.9 6.9 0 0 0 9.6 9.6Z"/></svg>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu" aria-controls="navLinks" aria-expanded="false">
+          <span class="nav-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
         </button>
       </div>
     </div>
@@ -631,6 +634,6 @@
   </button>
 
   <script src="assets/i18n.js?v=202612231930"></script>
-  <script src="assets/main.js?v=202612231930"></script>
+  <script src="assets/main.js?v=202612241700"></script>
 </body>
 </html>

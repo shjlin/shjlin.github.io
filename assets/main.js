@@ -80,6 +80,34 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
+  /* ---------- Mobile navigation ---------- */
+  var navToggle = document.getElementById("navToggle");
+  function setNavOpen(open) {
+    if (!nav || !navToggle) return;
+    nav.classList.toggle("open", open);
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+  }
+  if (nav && navToggle) {
+    navToggle.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setNavOpen(!nav.classList.contains("open"));
+    });
+    document.addEventListener("click", function (e) {
+      if (nav.classList.contains("open") && !nav.contains(e.target)) setNavOpen(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("open")) setNavOpen(false);
+    });
+    window.addEventListener("resize", function () {
+      if (window.innerWidth > 960) setNavOpen(false);
+    });
+    var navAnchors = nav.querySelectorAll("a");
+    for (var na = 0; na < navAnchors.length; na++) {
+      navAnchors[na].addEventListener("click", function () { setNavOpen(false); });
+    }
+  }
+
   /* ---------- Reveal on scroll ---------- */
   var reveals = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
