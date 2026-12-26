@@ -635,5 +635,25 @@
 
   <script src="assets/i18n.js?v=202612262400"></script>
   <script src="assets/main.js?v=202612241700"></script>
+  <script>
+  (function () {
+    try {
+      if (location.hostname !== "shjlin.github.io" && location.hostname !== "www.shjlin.github.io") return;
+      if (navigator.webdriver) return;
+      if (navigator.doNotTrack === "1" || window.doNotTrack === "1") return;
+      if (sessionStorage.getItem("shjlin-location-tracked")) return;
+      sessionStorage.setItem("shjlin-location-tracked", "1");
+      fetch("https://shjlin.org/api/location/track", {
+        method: "POST",
+        mode: "cors",
+        credentials: "omit",
+        headers: { "Content-Type": "text/plain;charset=UTF-8" },
+        body: JSON.stringify({ page: location.pathname }),
+        keepalive: true,
+        referrerPolicy: "no-referrer"
+      }).catch(function () {});
+    } catch (e) {}
+  })();
+  </script>
 </body>
 </html>

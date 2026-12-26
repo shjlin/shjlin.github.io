@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="color-scheme" content="light">
+<title>访问者位置 · Shing Ho J. Lin</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232f5bea'/%3E%3Cpath d='M32 13c-7 0-12 5-12 12 0 9 12 24 12 24s12-15 12-24c0-7-5-12-12-12zm0 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root {
+    --bg: #fbfbfd; --ink: #141922; --ink-2: #344054; --muted: #6b7587;
+    --line: #e4e8f0; --soft: #eef1f6; --accent: #2f5bea; --accent-soft: #eef3ff;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif;
+    --serif: ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { color-scheme: light; }
+  body {
+    margin: 0; color: var(--ink); font-family: var(--sans);
+    -webkit-font-smoothing: antialiased;
+    background:
+      radial-gradient(1000px 520px at 50% -220px, #eef3ff 0%, rgba(238,243,255,0) 70%),
+      var(--bg);
+  }
+  main { width: min(1080px, 92vw); margin: 0 auto; padding: 56px 0 70px; }
+  .eyebrow {
+    margin: 0 0 12px; color: var(--accent);
+    font: 600 10.5px/1.4 var(--mono); letter-spacing: .15em;
+  }
+  .heading-row { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; }
+  h1 {
+    margin: 0; font: 600 clamp(2.2rem, 5vw, 3.5rem)/1.05 var(--serif);
+    letter-spacing: -.045em;
+  }
+  #reload {
+    flex: none; padding: 8px 13px; border: 1px solid var(--line); border-radius: 9px;
+    background: transparent; color: var(--ink-2); cursor: pointer;
+    font: 500 12px/1 var(--mono); transition: color .2s, border-color .2s;
+  }
+  #reload:hover { color: var(--accent); border-color: var(--accent); }
+  #reload:disabled { cursor: wait; opacity: .55; }
+  .lede { max-width: 790px; margin: 15px 0 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
+  .summary {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;
+    margin: 28px 0 16px;
+  }
+  .metric {
+    padding: 17px 19px 16px; background: #fff; border: 1px solid var(--line);
+    border-radius: 15px; box-shadow: 0 20px 46px -42px rgba(20, 25, 34, .4);
+  }
+  .metric span {
+    display: block; margin-bottom: 8px; color: var(--muted);
+    font: 600 10px/1.3 var(--mono); letter-spacing: .1em; text-transform: uppercase;
+  }
+  .metric strong { display: block; font: 600 1.9rem/1.1 var(--serif); letter-spacing: -.03em; }
+  .metric .date { font: 600 14px/1.55 var(--sans); letter-spacing: 0; }
+  .dashboard { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(245px, .8fr); gap: 16px; }
+  .panel {
+    min-width: 0; padding: 18px; background: #fff; border: 1px solid var(--line);
+    border-radius: 16px; box-shadow: 0 24px 50px -45px rgba(20, 25, 34, .42);
+  }
+  .map-panel { position: relative; padding: 10px; }
+  #map { width: 100%; height: 362px; border-radius: 10px; z-index: 0; background: #e8edf6; }
+  .empty {
+    position: absolute; inset: 10px; display: grid; place-items: center;
+    border: 1px dashed var(--line); border-radius: 10px; color: var(--muted);
+    background: rgba(255, 255, 255, .9); font-size: 13px;
+  }
+  .empty[hidden] { display: none; }
+  h2 {
+    margin: 0 0 15px; color: var(--ink); font: 600 11px/1.4 var(--mono);
+    letter-spacing: .12em; text-transform: uppercase;
+  }
+  .bars { display: grid; gap: 13px; margin: 0; padding: 0; list-style: none; }
+  .bars li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; align-items: center; }
+  .bar-top { min-width: 0; display: flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 600; }
+  .bar-name { overflow-wrap: anywhere; }
+  .bar-count { color: var(--muted); font: 500 12px/1 var(--mono); }
+  .bar-track { grid-column: 1 / -1; height: 5px; border-radius: 99px; background: var(--soft); overflow: hidden; }
+  .bar-fill { height: 100%; min-width: 4px; border-radius: inherit; background: var(--accent); }
+  .placeholder { color: var(--muted); font-size: 13px; }
+  .city-panel { margin-top: 16px; }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th {
+    padding: 0 12px 9px 0; color: var(--muted); text-align: left;
+    font: 600 10px/1.3 var(--mono); letter-spacing: .1em; text-transform: uppercase;
+    border-bottom: 1px solid var(--line);
+  }
+  td { padding: 11px 12px 11px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tbody tr:last-child td { border-bottom: 0; }
+  .num { text-align: right; font-family: var(--mono); white-space: nowrap; }
+  th.num { text-align: right; }
+  .foot { margin: 18px 0 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+  #status { margin: 12px 0 0; color: #b42318; font-size: 13px; }
+  #status:empty { display: none; }
+  .leaflet-control-attribution { font-size: 10px; }
+  @media (max-width: 880px) {
+    .dashboard { grid-template-columns: 1fr; }
+    #map { height: 320px; }
+  }
+  @media (max-width: 560px) {
+    main { padding: 36px 0 54px; }
+    .summary { grid-template-columns: 1fr; gap: 9px; }
+    .metric { padding: 14px 16px; }
+    .metric strong { font-size: 1.65rem; }
+    .panel { padding: 14px; }
+    .map-panel { padding: 8px; }
+    #map { height: 290px; }
+    .empty { inset: 8px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="page-head">
+    <p class="eyebrow">VISITOR LOCATIONS</p>
+    <div class="heading-row">
+      <h1>访问者位置</h1>
+      <button id="reload" type="button">刷新</button>
+    </div>
+    <p class="lede">来自 shjlin.github.io 主页的访问。国家/地区、城市与近似坐标由 Cloudflare 边缘节点估算；同一浏览器会话只计一次，不保存原始 IP。</p>
+  </header>
+
+  <div class="summary" aria-live="polite">
+    <div class="metric"><span>总访问</span><strong id="total">—</strong></div>
+    <div class="metric"><span>国家 / 地区</span><strong id="countryCount">—</strong></div>
+    <div class="metric"><span>更新时间</span><strong id="updated" class="date">—</strong></div>
+  </div>
+  <p id="status" role="status"></p>
+
+  <div class="dashboard">
+    <section class="panel map-panel" aria-label="访问者位置地图">
+      <div id="map"></div>
+      <div class="empty" id="mapEmpty" hidden>暂无可定位的访问</div>
+    </section>
+    <section class="panel" aria-labelledby="countries-title">
+      <h2 id="countries-title">国家 / 地区</h2>
+      <ol class="bars" id="countries"><li class="placeholder">加载中…</li></ol>
+    </section>
+  </div>
+
+  <section class="panel city-panel" aria-labelledby="cities-title">
+    <h2 id="cities-title">城市</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>城市</th><th>国家 / 地区</th><th class="num">访问</th></tr></thead>
+        <tbody id="cities"><tr><td colspan="3" class="placeholder">加载中…</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="foot">统计保存约 365 天。此页面不进入主页导航，也未被主页链接。</p>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  var API = "https://shjlin.org/api/location/stats";
+  var map = null;
+  var markers = null;
+  if (typeof L !== "undefined") {
+    map = L.map("map", {
+      worldCopyJump: true,
+      scrollWheelZoom: false,
+      minZoom: 2,
+      maxZoom: 7
+    }).setView([22, 10], 2);
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
+    }).addTo(map);
+    markers = L.layerGroup().addTo(map);
+  } else {
+    var mapEmpty = document.getElementById("mapEmpty");
+    mapEmpty.hidden = false;
+    mapEmpty.textContent = "地图组件加载失败";
+  }
+
+  var regionNames = null;
+  try {
+    regionNames = new Intl.DisplayNames(["zh-CN"], { type: "region" });
+  } catch (e) {}
+
+  function placeName(code) {
+    if (!code) return "未知地区";
+    if (regionNames) {
+      try {
+        var name = regionNames.of(code);
+        if (name) return name;
+      } catch (e) {}
+    }
+    return code;
+  }
+
+  function flag(code) {
+    if (!/^[A-Za-z]{2}$/.test(code || "")) return "";
+    return String.fromCodePoint.apply(null, code.toUpperCase().split("").map(function (c) {
+      return 127397 + c.charCodeAt(0);
+    }));
+  }
+
+  function fmt(n) {
+    return new Intl.NumberFormat("zh-CN").format(Number(n) || 0);
+  }
+
+  function esc(value) {
+    return String(value).replace(/[&<>"']/g, function (ch) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+    });
+  }
+
+  function render(data) {
+    var total = data.total || 0;
+    var countries = data.countries || [];
+    var cities = data.cities || [];
+    document.getElementById("total").textContent = fmt(total);
+    document.getElementById("countryCount").textContent = fmt(countries.length);
+    document.getElementById("updated").textContent = data.updatedAt
+      ? new Date(data.updatedAt).toLocaleString("zh-CN", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })
+      : "—";
+
+    var list = document.getElementById("countries");
+    list.textContent = "";
+    if (!countries.length) {
+      var empty = document.createElement("li");
+      empty.className = "placeholder";
+      empty.textContent = "暂无数据";
+      list.appendChild(empty);
+    } else {
+      var max = Math.max.apply(null, countries.map(function (c) { return c.count; }).concat([1]));
+      countries.forEach(function (c) {
+        var li = document.createElement("li");
+        var top = document.createElement("div");
+        top.className = "bar-top";
+        var name = document.createElement("span");
+        name.className = "bar-name";
+        name.textContent = flag(c.code) + " " + placeName(c.code);
+        top.appendChild(name);
+        var count = document.createElement("span");
+        count.className = "bar-count";
+        count.textContent = fmt(c.count);
+        li.appendChild(top);
+        li.appendChild(count);
+        var track = document.createElement("div");
+        track.className = "bar-track";
+        var fill = document.createElement("div");
+        fill.className = "bar-fill";
+        fill.style.width = Math.max(3, Math.round((c.count / max) * 100)) + "%";
+        track.appendChild(fill);
+        li.appendChild(track);
+        list.appendChild(li);
+      });
+    }
+
+    var tbody = document.getElementById("cities");
+    tbody.textContent = "";
+    if (!cities.length) {
+      var row = document.createElement("tr");
+      var cell = document.createElement("td");
+      cell.colSpan = 3;
+      cell.className = "placeholder";
+      cell.textContent = "暂无数据";
+      row.appendChild(cell);
+      tbody.appendChild(row);
+    } else {
+      cities.forEach(function (c) {
+        var tr = document.createElement("tr");
+        var city = document.createElement("td");
+        city.textContent = c.city || "未知城市";
+        var country = document.createElement("td");
+        country.textContent = placeName(c.country) + (c.region ? " · " + c.region : "");
+        var count = document.createElement("td");
+        count.className = "num";
+        count.textContent = fmt(c.count);
+        tr.appendChild(city);
+        tr.appendChild(country);
+        tr.appendChild(count);
+        tbody.appendChild(tr);
+      });
+    }
+
+    if (markers) {
+      markers.clearLayers();
+      var points = cities.filter(function (c) {
+        return Number.isFinite(c.lat) && Number.isFinite(c.lon);
+      });
+      points.forEach(function (c) {
+        var radius = Math.min(26, 5 + Math.sqrt(c.count) * 3);
+        L.circleMarker([c.lat, c.lon], {
+          radius: radius,
+          color: "#2f5bea",
+          weight: 1.5,
+          fillColor: "#2f5bea",
+          fillOpacity: 0.25
+        }).bindTooltip(
+          esc(c.city || "未知城市") + " · " + esc(placeName(c.country)) + " · " + fmt(c.count) + " 次"
+        ).addTo(markers);
+      });
+      document.getElementById("mapEmpty").hidden = points.length > 0;
+      if (points.length > 1) {
+        map.fitBounds(L.latLngBounds(points.map(function (p) { return [p.lat, p.lon]; })).pad(0.35), { maxZoom: 5 });
+      } else if (points.length === 1) {
+        map.setView([points[0].lat, points[0].lon], 4);
+      } else {
+        map.setView([22, 10], 2);
+      }
+    }
+  }
+
+  var reload = document.getElementById("reload");
+  async function load() {
+    reload.disabled = true;
+    reload.textContent = "刷新中…";
+    var status = document.getElementById("status");
+    try {
+      var res = await fetch(API, { cache: "no-store" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      var data = await res.json();
+      status.textContent = "";
+      render(data);
+    } catch (err) {
+      status.textContent = "加载失败，请稍后重试。";
+    } finally {
+      reload.disabled = false;
+      reload.textContent = "刷新";
+    }
+  }
+
+  reload.addEventListener("click", load);
+  load();
+})();
+</script>
+</body>
+</html>
