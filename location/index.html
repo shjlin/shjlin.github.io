@@ -190,7 +190,11 @@
   } catch (e) {}
 
   function placeName(code) {
+    code = String(code || "").toUpperCase();
     if (!code) return "未知地区";
+    if (code === "TW") return "中国台湾";
+    if (code === "HK") return "中国香港";
+    if (code === "MO") return "中国澳门";
     if (regionNames) {
       try {
         var name = regionNames.of(code);
@@ -201,6 +205,8 @@
   }
 
   function flag(code) {
+    code = String(code || "").toUpperCase();
+    if (code === "TW") code = "CN";
     if (!/^[A-Za-z]{2}$/.test(code || "")) return "";
     return String.fromCodePoint.apply(null, code.toUpperCase().split("").map(function (c) {
       return 127397 + c.charCodeAt(0);
